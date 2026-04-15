@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java后端工程师 - 个人技术展示</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+
+        /* 页面整体样式 */
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* 头部导航 */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        /* 模块通用样式 */
+        .section {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            margin: 30px 0;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+        }
+
+        .section h2 {
+            color: #2c3e50;
+            font-size: 28px;
+            margin-bottom: 20px;
+            border-left: 5px solid #3498db;
+            padding-left: 15px;
+        }
+
+        /* 个人简介 */
+        .profile {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .profile-text {
+            flex: 1;
+        }
+
+        .profile-text p {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        /* 技术栈标签 */
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .tech-tag {
+            background-color: #3498db;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .tech-tag.java { background-color: #b7472a; }
+        .tech-tag.spring { background-color: #6db33f; }
+        .tech-tag.db { background-color: #f39c12; }
+        .tech-tag.mq { background-color: #8e44ad; }
+        .tech-tag.cloud { background-color: #27ae60; }
+        .tech-tag.tools { background-color: #7f8c8d; }
+
+        /* 项目经验 */
+        .project-item {
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .project-item:last-child {
+            border-bottom: none;
+        }
+
+        .project-item h3 {
+            color: #3498db;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .project-item .desc {
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .project-item .tech {
+            color: #999;
+            font-style: italic;
+        }
+
+        /* 技能优势 */
+        .advantage-list {
+            list-style: none;
+        }
+
+        .advantage-list li {
+            padding: 10px 0;
+            font-size: 16px;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        .advantage-list li::before {
+            content: "✔";
+            color: #27ae60;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        /* 联系方式 */
+        .contact-info {
+            font-size: 16px;
+        }
+
+        .contact-info p {
+            margin: 10px 0;
+        }
+
+        .contact-info a {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* 底部 */
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #777;
+            background-color: #2c3e50;
+            color: white;
+            margin-top: 50px;
+        }
+
+        /* 响应式适配 */
+        @media (max-width: 768px) {
+            .profile {
+                flex-direction: column;
+                text-align: center;
+            }
+            header h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- 头部 -->
+<header>
+    <div class="container">
+        <h1>Java 后端开发工程师</h1>
+        <p>专注高可用、高性能后端服务设计与开发 | 深耕企业级微服务架构</p>
+    </div>
+</header>
+
+<div class="container">
+
+    <!-- 个人简介 -->
+    <section class="section">
+        <h2>个人简介</h2>
+        <div class="profile">
+            <div class="profile-text">
+                <p>拥有扎实的计算机基础与Java后端开发经验，熟练掌握Java核心技术、Spring全家桶、微服务、数据库优化、分布式系统开发。</p>
+                <p>具备完整的后端项目开发能力：需求分析 → 接口设计 → 代码开发 → 单元测试 → 部署上线 → 性能优化。</p>
+                <p>热爱技术、追求代码质量，善于解决复杂业务与技术难题，具备良好的工程化思维与团队协作能力。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心技术栈 -->
+    <section class="section">
+        <h2>核心技术栈</h2>
+        <div class="tech-stack">
+            <div class="tech-tag java">Java 8/11</div>
+            <div class="tech-tag java">Spring Boot</div>
+            <div class="tech-tag spring">Spring Cloud</div>
+            <div class="tech-tag spring">Spring MVC</div>
+            <div class="tech-tag spring">MyBatis/MyBatis-Plus</div>
+            <div class="tech-tag db">MySQL</div>
+            <div class="tech-tag db">Redis</div>
+            <div class="tech-tag db">MongoDB</div>
+            <div class="tech-tag mq">RabbitMQ</div>
+            <div class="tech-tag mq">RocketMQ</div>
+            <div class="tech-tag cloud">Nacos</div>
+            <div class="tech-tag cloud">Sentinel</div>
+            <div class="tech-tag cloud">Seata</div>
+            <div class="tech-tag tools">Docker</div>
+            <div class="tech-tag tools">Git</div>
+            <div class="tech-tag tools">Maven</div>
+            <div class="tech-tag tools">Jenkins</div>
+            <div class="tech-tag tools">Linux</div>
+        </div>
+    </section>
+
+    <!-- 项目经验 -->
+    <section class="section">
+        <h2>项目经验（企业级后端项目）</h2>
+
+        <div class="project-item">
+            <h3>微服务电商管理系统</h3>
+            <p class="desc">负责商品服务、订单服务、库存服务模块开发，基于Spring Cloud Alibaba微服务架构实现服务拆分与治理。</p>
+            <p class="tech">使用技术：Spring Boot + Spring Cloud + Nacos + MySQL + Redis + RocketMQ</p>
+        </div>
+
+        <div class="project-item">
+            <h3>企业后台管理系统</h3>
+            <p class="desc">设计并实现权限管理、日志管理、接口文档、数据统计模块，完成接口开发与性能调优。</p>
+            <p class="tech">使用技术：Spring Boot + MyBatis-Plus + Shiro + Swagger + MySQL</p>
+        </div>
+
+        <div class="project-item">
+            <h3>高并发接口优化项目</h3>
+            <p class="desc">针对核心接口进行性能优化，通过缓存、异步、分库分表、SQL优化将接口响应时间降低80%。</p>
+            <p class="tech">使用技术：Redis + 多线程 + 异步处理 + MySQL索引优化</p>
+        </div>
+    </section>
+
+    <!-- 专业能力 -->
+    <section class="section">
+        <h2>后端核心能力</h2>
+        <ul class="advantage-list">
+            <li>熟练使用Java基础、集合、多线程、JVM调优、IO/NIO</li>
+            <li>精通Spring Boot/Spring Cloud微服务架构开发与服务治理</li>
+            <li>熟练MySQL数据库设计、索引优化、事务、SQL调优</li>
+            <li>熟练使用Redis实现缓存、分布式锁、限流、消息订阅等场景</li>
+            <li>熟练使用消息队列实现异步、解耦、削峰</li>
+            <li>具备分布式系统开发经验：分布式事务、分布式锁、服务熔断降级</li>
+            <li>熟练Linux环境部署、Docker容器化、CI/CD流程</li>
+            <li>具备良好的代码规范、设计模式应用、单元测试习惯</li>
+        </ul>
+    </section>
+
+    <!-- 联系方式 -->
+    <section class="section">
+        <h2>联系方式</h2>
+        <div class="contact-info">
+            <p>📞 电话：138 **** 8888</p>
+            <p>📧 邮箱：yourname@163.com</p>
+            <p>💼 GitHub：<a href="https://github.com/" target="_blank">https://github.com/yourname</a></p>
+            <p>📍 地点：北京市</p>
+        </div>
+    </section>
+
+</div>
+
+<!-- 底部 -->
+<footer>
+    <p>Java后端工程师 | 技术成就价值 © 2025 个人技术展示</p>
+</footer>
+
+</body>
+</html>
